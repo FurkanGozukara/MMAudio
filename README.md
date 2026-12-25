@@ -1,3 +1,81 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# MMAudio: AI Sound Effects and Audio for Silent Videos
+
+**Generate sound that matches the picture of any video, or make audio from a text prompt or an image, in the SECourses MMAudio app with batch folders.**
+
+<a href="https://www.patreon.com/posts/117990364"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="MMAudio 1-Click Installers: Generate Audio for Any Video"></a>
+<a href="https://furkangozukara.com/apps/mmaudio-1-click-installers-generate-audio-for-any-video/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=504f8S4MLTw"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[MMAudio 1-Click Installers: Generate Audio for Any Video](https://www.patreon.com/posts/117990364)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio)
+
+MMAudio is a research model from the University of Illinois Urbana-Champaign and Sony AI. It watches a video, reads an optional prompt and creates audio in sync with the frames, which makes it useful for silent AI videos and game scenes.
+
+This fork adds `app.py`, the SECourses interface. It has tabs for video to audio, text to audio and image to audio, each with batch processing, several generations per input and saved configurations. The Patreon installers for Windows, RunPod, SimplePod and Massed Compute use this repository.
+
+## What you get
+
+- Video to audio with or without a prompt, on clips or whole folders
+- Text to audio with one prompt per line, and an experimental image to audio mode
+- Up to 20 variations per input, with seed, steps, guidance strength and length up to 90 seconds
+- Batch runs that skip finished files and save the settings of each result
+- 100 text-to-audio prompts and a method for writing prompts with Google AI Studio on the Patreon post
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=504f8S4MLTw"><img src="https://img.youtube.com/vi/504f8S4MLTw/maxresdefault.jpg" width="100%" alt="MMAudio Synced Sound Effects for Silent Videos: Runs on RTX 5000, 4000 and 3000 GPUs"></a><br><a href="https://www.youtube.com/watch?v=504f8S4MLTw"><b>MMAudio Synced Sound Effects for Silent Videos: Runs on RTX 5000, 4000 and 3000 GPUs</b></a><br><a href="https://furkangozukara.com/videos/mmaudio-from-sony-ai-full-tutorial-open-source-ai-audio-generator-for/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [MMAudio 1-Click Installers: Generate Audio for Any Video](https://furkangozukara.com/apps/mmaudio-1-click-installers-generate-audio-for-any-video/): MMAudio generates matching sound for any video, amazing for AI generated videos and games; V12 uses CUDA 12.9, Torch 2.8 and Flash Attention.
+- [MMAudio Tutorial: Open Source AI Audio Generator for Videos & Games](https://furkangozukara.com/apps/mmaudio-tutorial-open-source-ai-audio-generator-for-videos-games/): MMAudio makes synced sound for videos, images and text prompts; this tutorial installs it on Windows in 1 click and compares RTX 5090 and 3090 Ti speed.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+- [AI Music & Song Generation Tutorials: ACE-Step, LeVo and More](https://furkangozukara.com/playlists/music-and-song-generation-ai-models/): Make full songs with vocals and lyrics using local AI music generators on your own PC.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ovi Premium App: Text & Image to Video With Audio, 1-Click Install](https://www.patreon.com/posts/140393220)**: Ovi SECourses Premium app generates 121-frame videos with real audio from text or images, like VEO 3 and SORA 2, with block swapping for low VRAM GPUs. ([guide](https://furkangozukara.com/apps/ovi-premium-app-text-image-to-video-with-audio-1-click-install/))
+- **[ACE-Step 1.5 XL Premium: Music & Song Generator With 1-Click Install](https://www.patreon.com/posts/157675060)**: ACE-Step 1.5 XL Premium generates full songs locally with the Turbo, SFT and Base models; the V8 INT8 update makes SFT and Base songs up to 1.9x faster. ([guide](https://furkangozukara.com/apps/ace-step-1-5-xl-premium-music-song-generator-with-1-click-install/))
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+
+## ❓ Questions and answers
+
+**Where is the 1-click MMAudio installer?**
+
+It is attached to the [MMAudio post on Patreon](https://www.patreon.com/posts/117990364) with the instructions for Windows and cloud GPUs.
+
+**How do I add sound to an AI video without sound?**
+
+Open the Video-to-Audio tab, load the clip and generate. A prompt is optional. Make a few versions with different seeds and keep the best one.
+
+**Does MMAudio work on a GPU with less than 8 GB?**
+
+Yes. The start file of the app has a second option for GPUs below 8 GB, as the tutorial shows.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <div align="center">
 <p align="center">
   <h2>MMAudio</h2>
